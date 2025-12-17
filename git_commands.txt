@@ -1,0 +1,12 @@
+
+#Git Commands
+git config --global user.name "username" -> To assign the username for the git
+git config --global user.email "user email" -> To assign the email ID for the git
+git config --global init.defaultbranch main -> To set main as a default branch
+git init -> To initiate the git in the directory
+git add . -> To stage all the unstaged files
+git commit -m "Commit message" -> To commit all the stages
+git branch -> To check the branches
+git branch <branchname> -> To create a new branch from the current branch
+git checkout <branchname> -> To switch the branch
+git checkout -b <branchname> -> To create and switch into that branch
