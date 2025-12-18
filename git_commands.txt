@@ -10,3 +10,8 @@ git branch -> To check the branches
 git branch <branchname> -> To create a new branch from the current branch
 git checkout <branchname> -> To switch the branch
 git checkout -b <branchname> -> To create and switch into that branch
+git pull -> It will pull current branch contents from remote to local
+git push -u origin <branchname> -> It will push current branch contents from local to remote
+git merge <branch name> -> TO merge given branch to current branch
+Forward merge -> feature -> main (Merging feature branch to main branch)
+Backward merge -> main -> feature (Merging main branch to feature branch to keep feature branch up to date with main branch)
