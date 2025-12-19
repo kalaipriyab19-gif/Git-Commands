@@ -13,5 +13,12 @@ git checkout -b <branchname> -> To create and switch into that branch
 git pull -> It will pull current branch contents from remote to local
 git push -u origin <branchname> -> It will push current branch contents from local to remote
 git merge <branch name> -> TO merge given branch to current branch
-Forward merge -> feature -> main (Merging feature branch to main branch)
-Backward merge -> main -> feature (Merging main branch to feature branch to keep feature branch up to date with main branch)
+Forward merge -> Merging feature branch to main branch (feature -> main)
+Backward merge -> Merging main branch to feature branch to keep feature branch up to date with main branch (main -> feature)
+git reset --soft <commit id> -> It will remove the commits which you have made after your given commit id, but it will keep all the changes as staged.
+git reset --hard <commit id> -> It will remove the commits as well the changes which you have done after your given commit id
+git reset <commit id> -> It will remove the commits which you have made after your given commit id, but it will keep all the changes as unstaged.
+git revert <commit id> -> It will point the head to the given commit id, but it will not remove commits as reset. Instead it will keep the history of commits
+git stash -> To hide the unfinished work to start some other priority work
+git stash list -> To list all the stash you made in the past
+git stash apply "<stash id>" -> To apply those stash in current code
